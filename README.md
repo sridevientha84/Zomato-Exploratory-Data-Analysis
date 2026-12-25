@@ -99,5 +99,3 @@ This project demonstrates how Python-based Exploratory Data Analysis can transfo
 
 ## Author
 Sridevi Entha
-
-**Note:** These findings are based only on the 148 restaurant records analyzed in this project and should not be generalized to all Zomato restaurants.
